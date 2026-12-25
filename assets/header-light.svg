@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Malak Walid, Computer Science student, web development and data engineering">
+<rect x="1" y="1" width="1198" height="258" rx="14" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<rect x="72" y="70" width="5" height="120" rx="2.5" fill="#0969da"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="106" y="116" font-size="58" font-weight="700" letter-spacing="-1" fill="#1f2328">Malak Walid</text>
+<text x="108" y="156" font-size="25" fill="#59636e">Computer Science Student, Nile University</text>
+<text x="108" y="190" font-size="21" font-weight="600" fill="#0969da">Web Development  /  Data Engineering  /  AI</text>
+</g></svg>
