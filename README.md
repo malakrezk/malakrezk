@@ -56,8 +56,8 @@ I'm a senior Computer Science student at Nile University in Cairo, Egypt, workin
 ## GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=stars%252Cissues%252Ccontribs&show_icons=true&card_width=400&hide_border=true&disable_animations=true&bg_color=0d1117&title_color=4493f8&text_color=9198a1&icon_color=4493f8">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=stars%2Cissues%2Ccontribs&show_icons=true&card_width=400&hide_border=true&disable_animations=true&bg_color=ffffff&title_color=0969da&text_color=59636e&icon_color=0969da" alt="Malak Walid's GitHub statistics">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=issues&show_icons=true&card_width=380&hide_border=true&disable_animations=true&bg_color=0d1117&title_color=4493f8&text_color=9198a1&icon_color=4493f8">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=issues&show_icons=true&card_width=380&hide_border=true&disable_animations=true&bg_color=ffffff&title_color=0969da&text_color=59636e&icon_color=0969da" alt="Malak Walid's GitHub statistics">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakrezk&layout=compact&hide_border=true&disable_animations=true&bg_color=0d1117&title_color=4493f8&text_color=9198a1">
