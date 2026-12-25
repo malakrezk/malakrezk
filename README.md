@@ -23,8 +23,8 @@ I'm a senior Computer Science student at Nile University in Cairo, Egypt, workin
 ## Technical Skills
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,js,java,c,cpp,react,html,css,tailwind,vite,postgres,docker,git&theme=dark">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,c,cpp,react,html,css,tailwind,vite,postgres,docker,git&theme=light" alt="Python, TypeScript, JavaScript, Java, C, C++, React, HTML, CSS, Tailwind CSS, Vite, PostgreSQL, Docker, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+  <img src="./assets/skills-light.svg" alt="Python, TypeScript, JavaScript, Java, C, C++, React, HTML, CSS, Tailwind CSS, Vite, PostgreSQL, Docker, Git" width="100%">
 </picture>
 
 | Area | Technologies |
@@ -56,10 +56,10 @@ I'm a senior Computer Science student at Nile University in Cairo, Egypt, workin
 ## GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=stars,issues&show_icons=true&card_width=400&hide_border=true&bg_color=0d1117&title_color=4493f8&text_color=9198a1&icon_color=4493f8">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=stars,issues&show_icons=true&card_width=400&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=59636e&icon_color=0969da" alt="Malak Walid's GitHub statistics">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=stars%2Cissues&show_icons=true&card_width=400&hide_border=true&disable_animations=true&bg_color=0d1117&title_color=4493f8&text_color=9198a1&icon_color=4493f8">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=malakrezk&custom_title=GitHub%20Statistics&hide_rank=true&hide=stars%2Cissues&show_icons=true&card_width=400&hide_border=true&disable_animations=true&bg_color=ffffff&title_color=0969da&text_color=59636e&icon_color=0969da" alt="Malak Walid's GitHub statistics">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakrezk&layout=compact&hide_border=true&bg_color=0d1117&title_color=4493f8&text_color=9198a1">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakrezk&layout=compact&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=59636e" alt="Most used languages in Malak Walid's repositories">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malakrezk&layout=compact&hide_border=true&disable_animations=true&bg_color=0d1117&title_color=4493f8&text_color=9198a1">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakrezk&layout=compact&hide_border=true&disable_animations=true&bg_color=ffffff&title_color=0969da&text_color=59636e" alt="Most used languages in Malak Walid's repositories">
 </picture>
