@@ -7,6 +7,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/malak-walid-2a5874329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:M.Walid2346@nu.edu.eg"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgNGgyMGExIDEgMCAwIDEgMSAxdi42bC0xMSA3LTExLTdWNWExIDEgMCAwIDEgMS0xem0tMSA0djExYTEgMSAwIDAgMCAxIDFoMjBhMSAxIDAgMCAwIDEtMVY4bC0xMSA3eiIvPjwvc3ZnPg%3D%3D" alt="Email"></a>
+  <a href="https://github.com/malakrezk?tab=followers"><img src="https://img.shields.io/github/followers/malakrezk?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers"></a>
   <a href="https://github.com/malakrezk?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-24292f?style=for-the-badge&logo=github&logoColor=white" alt="All projects"></a>
 </p>
 
@@ -166,5 +168,6 @@ Course recommendation prototype using a prerequisite graph and Q-learning.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/malak-walid-2a5874329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:M.Walid2346@nu.edu.eg"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgNGgyMGExIDEgMCAwIDEgMSAxdi42bC0xMSA3LTExLTdWNWExIDEgMCAwIDEgMS0xem0tMSA0djExYTEgMSAwIDAgMCAxIDFoMjBhMSAxIDAgMCAwIDEtMVY4bC0xMSA3eiIvPjwvc3ZnPg%3D%3D" alt="Email"></a>
   <a href="https://github.com/malakrezk?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-24292f?style=for-the-badge&logo=github&logoColor=white" alt="All projects"></a>
 </p>
